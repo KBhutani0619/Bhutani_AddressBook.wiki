@@ -12,3 +12,4 @@ UML/Design: contains the following
 
 Section D: Working Screenshots: screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
 D.1) Work Instance 1: Read in entries from data file followed by listing. The data file must contain a minimum of 5 addresses. Show output screenshot and also show corresponding contents of data file
+Section E: Commit Hisotry[ Screen shots showing the GitHub repository commit]
